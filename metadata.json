@@ -1,0 +1,8 @@
+{
+  "name": "Sekolah Kajian Budaya",
+  "description": "Aplikasi resmi Sekolah Kajian Budaya PMII Rayon Adab dan Humaniora UIN Sunan Gunung Djati Bandung: arsip tulisan, buletin, modul kajian, makalah, dan pengumuman.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

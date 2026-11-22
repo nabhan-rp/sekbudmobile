@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Sekolah Kajian Budaya</string>
+    <string name="brand_header_title">SEKOLAH KAJIAN BUDAYA</string>
+    <string name="brand_tagline">“Sebuah ruang belajar bersama, tempat pemikiran, tulisan, dan kesadaran kritis tumbuh.”</string>
+    <string name="search_hint">Cari essay, puisi, opini, buletin, modul…</string>
+    <string name="nav_menu_desc">Buka menu navigasi</string>
+    <string name="nav_search_desc">Cari konten</string>
+    <string name="nav_close_desc">Tutup menu navigasi</string>
+    <string name="logo_desc">Logo Sekolah Kajian Budaya</string>
+    <string name="back_desc">Kembali</string>
+    <string name="read_more">Baca selengkapnya</string>
+    <string name="open_external_doc">Buka Dokumen Lengkap</string>
+    <string name="copy_account">Salin Nomor</string>
+    <string name="coming_soon_title">Kajian Segera Hadir</string>
+    <string name="empty_archive_title">Belum Ada Konten Tersedia</string>
+</resources>
